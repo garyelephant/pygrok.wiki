@@ -1,13 +1,13 @@
-1.    convert README.md to README.rst
+*    convert README.md to README.rst
 
 ```
 pandoc --from=markdown --to=rst --output=README.rst README.md
 ```
 
-2.    prepare for `.pypirc` configuration file in $HOME dir
+*    prepare for `.pypirc` configuration file in $HOME dir
 
 
-3.    publish to pypi
+*    publish to pypi
 
 ```
 python setup.py register -r pypi
